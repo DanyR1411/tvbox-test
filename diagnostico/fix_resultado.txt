@@ -1,0 +1,15 @@
+============================================= 
+  CORRECCIONES TVBox H20 - dom. 08/11/2026 21:58:44,53     
+============================================= 
+ 
+connected to 192.168.0.105:5555
+[FIX 1] Reiniciando servicio KeyMaster... 
+--- CPU antes --- 
+stop: must be root
+start: must be root
+--- CPU despues --- 
+[OK] KeyMaster reiniciado 
+[FIX 2] Limpiando cache Chrome... 
+--- Espacio antes --- 
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/block/dm-0 1.2G  1.1G   32M  98% /apex/com.android.resolv

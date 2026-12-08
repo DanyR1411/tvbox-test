@@ -1,0 +1,101 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 1955662 Realtime: 1955662
+
+Total PSS by process:
+     83,427K: system (pid 479)
+     52,838K: com.android.chrome (pid 5329)
+     41,457K: com.google.android.gms.persistent (pid 1091)
+     38,492K: com.android.tv.settings (pid 6200 / activities)
+     36,543K: com.google.android.googlequicksearchbox:interactor (pid 887)
+     34,657K: com.google.android.gms (pid 8874)
+     25,702K: com.hx.mboxlauncher (pid 1066 / activities)
+     21,875K: com.DeviceTest (pid 1031)
+     21,550K: com.android.chrome:privileged_process0 (pid 5464)
+     20,198K: com.google.android.gms.unstable (pid 6142)
+     14,275K: com.android.systemui (pid 636)
+     12,998K: android.process.media (pid 6826)
+     12,065K: com.android.inputmethod.latin (pid 786)
+      9,749K: com.hx.rcs (pid 982)
+      9,716K: zygote (pid 271)
+      9,589K: audioserver (pid 299)
+      8,255K: com.android.networkstack (pid 680)
+      7,932K: media.swcodec (pid 361)
+      7,471K: com.google.process.gapps (pid 8149)
+      7,200K: com.google.process.gservices (pid 10433)
+      6,347K: surfaceflinger (pid 192)
+      5,891K: mediaserver (pid 343)
+      5,645K: com.android.se (pid 948)
+      5,623K: com.example.changeled (pid 904)
+      5,599K: com.cghs.stresstest (pid 1008)
+      5,331K: com.hx.autotesttool (pid 919)
+      5,299K: com.hx.appcleaner (pid 971)
+      5,224K: media.extractor (pid 341)
+      5,177K: android.hardware.audio@2.0-service (pid 275)
+      4,906K: media.codec (pid 358)
+      4,652K: webview_zygote (pid 706)
+      4,050K: cameraserver (pid 332)
+      3,525K: android.hardware.camera.provider@2.4-service (pid 278)
+      3,338K: logd (pid 168)
+      2,881K: netd (pid 270)
+      2,770K: android.hardware.graphics.composer@2.1-service (pid 285)
+      2,437K: android.hardware.drm@1.2-service.widevine (pid 282)
+      2,327K: init (pid 1)
+      2,321K: adbd (pid 7284)
+      2,148K: media.metrics (pid 342)
+      2,114K: keystore (pid 339)
+      2,064K: statsd (pid 344)
+      2,063K: drmserver (pid 334)
+      2,007K: vold (pid 177)
+      1,734K: apexd (pid 249)
+      1,689K: installd (pid 338)
+      1,640K: wpa_supplicant (pid 856)
+      1,603K: android.hardware.camera.provider@2.4-external-service (pid 277)
+      1,603K: idmap2d (pid 336)
+      1,509K: rockchip.hardware.rockit@1.0-service (pid 297)
+      1,481K: android.hardware.keymaster@3.0-service (pid 191)
+      1,456K: mediadrmserver (pid 340)
+      1,431K: init (pid 158)
+      1,417K: android.hardware.graphics.allocator@2.0-service (pid 284)
+      1,394K: ueventd (pid 160)
+      1,278K: init (pid 159)
+MemTotal:        1994752 kB
+MemFree:         1059276 kB
+MemAvailable:    1521472 kB
+Buffers:             940 kB
+Cached:           531172 kB
+SwapCached:         1860 kB
+Active:           484472 kB
+Inactive:         273168 kB
+Active(anon):     134080 kB
+Inactive(anon):   132012 kB
+Active(file):     350392 kB
+Inactive(file):   141156 kB
+Unevictable:        2752 kB
+Mlocked:            2752 kB
+HighTotal:        262140 kB
+HighFree:           3304 kB
+LowTotal:        1732612 kB
+LowFree:         1055972 kB
+SwapTotal:        502228 kB
+SwapFree:         402900 kB
+Dirty:                 4 kB
+Writeback:             0 kB
+AnonPages:        226944 kB
+Mapped:           288952 kB
+Shmem:             38512 kB
+Slab:              62868 kB
+SReclaimable:      20416 kB
+SUnreclaim:        42452 kB
+KernelStack:        7048 kB
+PageTables:        21600 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     1004460 kB
+Committed_AS:   20346928 kB
+VmallocTotal:     245760 kB
+VmallocUsed:        6012 kB
+VmallocChunk:          0 kB
+Percpu:              688 kB
+CmaTotal:          16384 kB
+CmaFree:            2396 kB

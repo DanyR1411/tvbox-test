@@ -1,0 +1,40 @@
+  OOM levels:
+    -900: SYSTEM_ADJ (   32,768K)
+    -800: PERSISTENT_PROC_ADJ (   32,768K)
+    -700: PERSISTENT_SERVICE_ADJ (   32,768K)
+      0: FOREGROUND_APP_ADJ (   32,768K)
+     100: VISIBLE_APP_ADJ (   40,960K)
+     200: PERCEPTIBLE_APP_ADJ (   49,152K)
+     250: PERCEPTIBLE_LOW_APP_ADJ (   57,344K)
+     300: BACKUP_APP_ADJ (   65,536K)
+     400: HEAVY_WEIGHT_APP_ADJ (   65,536K)
+     500: SERVICE_ADJ (   65,536K)
+     600: HOME_APP_ADJ (   65,536K)
+     700: PREVIOUS_APP_ADJ (   65,536K)
+     800: SERVICE_B_ADJ (   65,536K)
+     900: CACHED_APP_MIN_ADJ (   65,536K)
+     999: CACHED_APP_MAX_ADJ (   81,920K)
+
+  Process OOM control (22 total, non-act at 4, non-svc at 4):
+    PERS #21: sys    F/ /PER  trm: 5 479:system/1000 (fixed)
+        oom: max=-900 curRaw=-900 setRaw=-900 cur=-900 set=-900
+        state: cur=PER  set=PER  lastPss=78MB lastSwapPss=6.5MB lastCachedPss=0.00
+        cached=false empty=false hasAboveClient=false
+    PERS #20: pers   F/ /PER  trm: 5 636:com.android.systemui/u0a46 (fixed)
+        oom: max=-800 curRaw=-800 setRaw=-800 cur=-800 set=-800
+        state: cur=PER  set=PER  lastPss=13MB lastSwapPss=1.6MB lastCachedPss=0.00
+        cached=false empty=false hasAboveClient=false
+    PERS #19: pers   F/ /PER  trm: 5 680:com.android.networkstack/1073 (fixed)
+        oom: max=-800 curRaw=-800 setRaw=-800 cur=-800 set=-800
+        state: cur=PER  set=PER  lastPss=7.6MB lastSwapPss=862KB lastCachedPss=0.00
+        cached=false empty=false hasAboveClient=false
+    PERS #18: pers   F/ /PER  trm: 5 904:com.example.changeled/1000 (fixed)
+        oom: max=-800 curRaw=-800 setRaw=-800 cur=-800 set=-800
+        state: cur=PER  set=PER  lastPss=5.5MB lastSwapPss=806KB lastCachedPss=0.00
+        cached=false empty=false hasAboveClient=false
+    PERS #17: pers   F/ /PER  trm: 5 919:com.hx.autotesttool/1000 (fixed)
+        oom: max=-800 curRaw=-800 setRaw=-800 cur=-800 set=-800
+        state: cur=PER  set=PER  lastPss=5.3MB lastSwapPss=796KB lastCachedPss=0.00
+        cached=false empty=false hasAboveClient=false
+    PERS #16: pers   F/ /PER  trm: 5 948:com.android.se/1068 (fixed)
+        oom: max=-800 curRaw=-800 setRaw=-800 cur=-800 set=-800

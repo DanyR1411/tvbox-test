@@ -1,0 +1,12 @@
+Filesystem            Size  Used Avail Use% Mounted on
+tmpfs                 487M  644K  487M   1% /dev
+tmpfs                 487M     0  487M   0% /mnt
+tmpfs                 487M     0  487M   0% /apex
+/dev/block/mmcblk2p12  11M   80K   11M   1% /metadata
+/dev/block/dm-0       1.2G  1.1G   32M  98% /
+/dev/block/dm-1       158M  108M   47M  70% /vendor
+/dev/block/dm-3       263M  213M   45M  83% /odm
+/dev/block/dm-2        98M   93M  2.9M  97% /product
+/dev/block/mmcblk2p11 356M  3.2M  341M   1% /cache
+/dev/block/mmcblk2p17  10G  112M   10G   2% /data
+/data/media            10G  112M   10G   2% /storage/emulated

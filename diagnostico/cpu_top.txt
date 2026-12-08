@@ -1,0 +1,25 @@
+[s[999C[999B[6n[u[H[J[?25l[H[J[s[999C[999B[6n[uTasks: 195 total,   2 running, 193 sleeping,   0 stopped,   0 zombie
+  Mem:      1.9G total,      914M used,      1.0G free,      940K buffers
+ Swap:      490M total,       97M used,      394M free,      519M cached
+400%cpu   8%user   0%nice 119%sys 272%idle   0%iow   0%irq   0%sirq   0%host
+[7m  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS            [0m
+[1m  191 nobody       20   0  13M 3.9M 3.6M R  100   0.4  21:18.66 android.hardwar+[m
+[1m10890 shell        20   0 9.4M 3.3M 2.7M R 27.7   0.3   0:00.15 top -n 1 -d 1[m
+  108 root         RT   0    0    0    0 S  2.7   0.0   1:45.61 [irq/45-200a000+
+10891 shell        20   0 9.4M 2.6M 2.1M S  0.0   0.2   0:00.04 head -30
+10888 shell        20   0 7.6M 2.0M 1.7M S  0.0   0.2   0:00.02 sh -c top -n 1 +
+10682 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0H]
+10672 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:2H]
+10625 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:2-mm+
+10574 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/2:0H]
+10568 root         20   0    0    0    0 I  0.0   0.0   0:00.09 [kworker/3:0-ev+
+10515 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/3:1H]
+10470 root         20   0    0    0    0 I  0.0   0.0   0:00.02 [kworker/u8:1-m+
+10455 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u9:1-m+
+10433 u0_a13       20   0 1.1G  76M  61M S  0.0   7.7   0:00.43 com.google.proc+
+10388 root         20   0    0    0    0 I  0.0   0.0   0:00.03 [kworker/2:2-mm+
+10324 root         20   0    0    0    0 I  0.0   0.0   0:00.24 [kworker/0:1-hp+
+10243 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:1H-m+
+10204 root         20   0    0    0    0 I  0.0   0.0   0:00.10 [kworker/1:0-ev+
+10072 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/2:1H]
+10064 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:1H][?25h[0m[1000;1H[K[?25h[?25h[0m[1000;1H[K
